@@ -40,7 +40,7 @@ export function Sidebar() {
 
       {/* Sidebar Overlay/Push */}
       <aside 
-        className={`fixed top-0 right-0 z-[50] h-[stretch] flex flex-col bg-white dark:bg-dark-card border-l md:border-r border-light-divider/30 dark:border-dark-divider/30 p-6 md:p-0 transition-all duration-300 ease-in-out shadow-2xl md:shadow-none
+        className={`fixed top-0 right-0 z-[50] h-full flex flex-col bg-white dark:bg-dark-card border-l md:border-r border-light-divider/30 dark:border-dark-divider/30 p-6 md:p-0 transition-all duration-300 ease-in-out shadow-2xl md:shadow-none
         md:relative md:translate-x-0 overflow-hidden
         ${isOpen ? "translate-x-0 w-64 md:p-6" : "translate-x-full w-64 md:w-0 md:translate-x-0 md:p-0 border-none"}
         `}

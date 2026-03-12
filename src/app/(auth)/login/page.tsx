@@ -70,8 +70,8 @@ if (authToken) {
       </div>
 
       {/* Dark Mode Toggle Button (Top Left) */}
-      <div className="absolute top-8 left-8">
-        <ThemeToggle />
+      <div className="absolute top-8 left-8 z-10 ">
+        <ThemeToggle  size="max-sm:size-4" className="max-sm:p-2"/>
       </div>
 
       {/* Login Form Container */}
