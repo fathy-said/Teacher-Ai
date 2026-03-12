@@ -59,25 +59,25 @@ export function LoginForm() {
       transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
       className="bg-white dark:bg-dark-card rounded-[24px] shadow-[0px_0px_30px_0px_rgba(0,0,0,0.1)] dark:shadow-[0px_0px_30px_0px_rgba(0,0,0,0.5)] w-[520px] max-w-[95%] relative overflow-hidden transition-colors duration-500"
     >
-      <div className="px-10 py-11 flex flex-col items-center w-full">
+      <div className="px-6 sm:px-10 sm:py-11 py-6 flex flex-col items-center w-full">
         {/* Logo/Icon Container */}
         <motion.div
           initial={{ scale: 0.8 }}
           animate={{ scale: 1 }}
           transition={{ type: "spring", stiffness: 200, damping: 20 }}
-          className="mb-8"
+          className="sm:mb-8 mb-4"
         >
-          <div className="size-[100px] flex items-center justify-center [&>div]:w-full [&>div]:h-full">
+          <div className="sm:size-[100px] size-[80px]  flex items-center justify-center [&>div]:w-full [&>div]:h-full">
             <IconLogo />
           </div>
         </motion.div>
 
         {/* Header Texts */}
         <div className="flex flex-col gap-2 items-center text-center w-full mb-8">
-          <h1 className="text-[40px] font-bold text-light-textPrimary dark:text-dark-textPrimary leading-tight transition-colors duration-500">
+          <h1 className="sm:text-[40px] text-[32px] font-bold text-light-textPrimary dark:text-dark-textPrimary leading-tight transition-colors duration-500">
              أهلاً بك يا بطل! <span className="inline-block animate-wave">👋</span>
           </h1>
-          <p className="text-[20px] font-medium text-light-textSecondary dark:text-dark-textSecondary leading-relaxed transition-colors duration-500">
+          <p className="sm:text-[20px] text-[16px] font-medium text-light-textSecondary dark:text-dark-textSecondary leading-relaxed transition-colors duration-500">
             جاهز تبدأ رحلة التعلّم الذكي والممتع؟
           </p>
         </div>
@@ -96,10 +96,11 @@ export function LoginForm() {
                 render={({ field }) => (
                   <FormItem className="w-full">
                     <div className="flex gap-1 justify-start mb-2 items-center">
-                      <span className="text-[#dc64c9] text-lg leading-none">*</span>
-                      <label className="text-light-purple dark:text-dark-textSecondary text-lg font-medium leading-none transition-colors duration-500">
+                      <label className="text-light-purple dark:text-dark-textSecondary sm:text-lg text-base font-medium leading-none transition-colors duration-500">
                         البريد الإلكتروني
                       </label>
+                                            <span className="text-[#dc64c9] sm:text-lg text-base leading-none">*</span>
+
                     </div>
                     <FormControl>
                       <div className="relative group">
@@ -108,7 +109,7 @@ export function LoginForm() {
                         </div>
                         <Input
                           placeholder="أدخل البريد الإلكتروني الخاص بك"
-                          className="bg-light-inputBg dark:bg-dark-inputBg border-0 h-14 rounded-2xl pr-12 pl-4 text-right text-lg text-light-textPrimary dark:text-white placeholder:text-light-muted dark:placeholder:text-dark-muted focus-visible:ring-2 focus-visible:ring-light-purple/40 dark:focus-visible:ring-dark-purple/40 shadow-none transition-all"
+                          className="bg-light-inputBg dark:bg-dark-inputBg border-0 h-14 rounded-2xl pr-12 pl-4 text-right sm:text-lg text-base text-light-textPrimary dark:text-white placeholder:text-light-muted dark:placeholder:text-dark-muted focus-visible:ring-2 focus-visible:ring-light-purple/40 dark:focus-visible:ring-dark-purple/40 shadow-none transition-all"
                           {...field}
                         />
                       </div>
@@ -125,10 +126,11 @@ export function LoginForm() {
                 render={({ field }) => (
                   <FormItem className="w-full">
                     <div className="flex gap-1 justify-start mb-2 items-center">
-                      <span className="text-[#dc64c9] text-lg leading-none">*</span>
-                      <label className="text-light-purple dark:text-dark-textSecondary text-lg font-medium leading-none transition-colors duration-500">
+                      <label className="text-light-purple dark:text-dark-textSecondary sm:text-lg text-base font-medium leading-none transition-colors duration-500">
                         كلمة المرور
                       </label>
+                                            <span className="text-[#dc64c9] sm:text-lg text-base leading-none">*</span>
+
                     </div>
                     <FormControl>
                       <div className="relative group">
@@ -138,7 +140,7 @@ export function LoginForm() {
                         <Input
                           type={showPassword ? "text" : "password"}
                           placeholder="أدخل كلمة المرور الخاصة بك"
-                          className="bg-light-inputBg dark:bg-dark-inputBg border-0 h-14 rounded-2xl pr-12 pl-12 text-right text-lg text-light-textPrimary dark:text-white placeholder:text-light-muted dark:placeholder:text-dark-muted focus-visible:ring-2 focus-visible:ring-light-purple/40 dark:focus-visible:ring-dark-purple/40 shadow-none transition-all"
+                          className="bg-light-inputBg dark:bg-dark-inputBg border-0 h-14 rounded-2xl pr-12 pl-12 text-right sm:text-lg text-base text-light-textPrimary dark:text-white placeholder:text-light-muted dark:placeholder:text-dark-muted focus-visible:ring-2 focus-visible:ring-light-purple/40 dark:focus-visible:ring-dark-purple/40 shadow-none transition-all"
                           {...field}
                         />
                         <button
@@ -179,7 +181,7 @@ export function LoginForm() {
               <Button
                 type="submit"
                 disabled={isLoading || isSuccess}
-                className="w-full flex items-center border-none justify-center gap-3 h-14 rounded-2xl bg-gradient-to-l from-dark-purple to-light-textSecondary hover:opacity-90 transition-opacity shadow-[0px_4px_15px_0px_rgba(85,49,168,0.3)] text-white text-[22px] font-bold mt-2"
+                className="w-full flex items-center border-none justify-center gap-3 h-12 sm:h-14 rounded-2xl bg-gradient-to-l from-dark-purple to-light-textSecondary hover:opacity-90 transition-opacity shadow-[0px_4px_15px_0px_rgba(85,49,168,0.3)] text-white sm:text-[22px] text-[16px] font-bold mt-2"
               >
                 {isLoading || isSuccess ? (
                   <Loader2 className="animate-spin size-6" />
@@ -194,17 +196,17 @@ export function LoginForm() {
             </motion.div>
 
             {/* Below Button Area */}
-            <div className="flex flex-col gap-6 mt-2 items-center w-full">
+            <div className="flex flex-col gap-4 sm:gap-6 mt-2 items-center w-full">
               <a
                 href="#"
-                className="text-light-purple dark:text-dark-textSecondary text-[15px] hover:underline font-medium hover:text-light-textSecondary dark:hover:text-white transition-colors duration-500"
+                className="text-light-purple dark:text-dark-textSecondary sm:text-[15px] text-[12px] hover:underline font-medium hover:text-light-textSecondary dark:hover:text-white transition-colors duration-500"
               >
                 نسيت كلمة المرور؟
               </a>
 
               <div className="w-full h-px bg-light-divider dark:bg-dark-divider transition-colors duration-500" />
 
-              <p className="text-light-purple dark:text-dark-textSecondary text-lg font-bold flex items-center gap-1 justify-center transition-colors duration-500">
+              <p className="text-light-purple dark:text-dark-textSecondary sm:text-lg text-[12px] font-bold flex items-center gap-1 justify-center transition-colors duration-500">
                 ليس لديك حساب؟{" "}
                 <a href="#" className="hover:underline hover:text-light-pink transition-colors">
                   أنشئ حسابك الآن 🌟

@@ -1,8 +1,4 @@
 import { Readex_Pro } from "next/font/google";
-import IconRocket from "@/assets/icons/icon-Rocket";
-import IconBook from "@/assets/icons/icon-Book";
-import IconHeart from "@/assets/icons/icon-Heart";
-import IconStar from "@/assets/icons/icon-Star";
 import IconLogo from "@/assets/icons/icon-Logo"; // Placeholder, I'll check if this exists or just use an image/svg
 
 const readexPro = Readex_Pro({

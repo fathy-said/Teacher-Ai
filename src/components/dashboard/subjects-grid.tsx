@@ -2,8 +2,6 @@
 
 import { SubjectCard } from "./subject-card";
 import { BookOpen, Calculator, FlaskConical, Languages, Palette, MoonStar } from "lucide-react";
-
-export function SubjectsGrid() {
   const subjects = [
     {
       title: "العلوم",
@@ -36,6 +34,8 @@ export function SubjectsGrid() {
       colorVariant: "teal" as const,
     },
   ];
+export function SubjectsGrid() {
+
 
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[30px] w-full   p-[30px]">

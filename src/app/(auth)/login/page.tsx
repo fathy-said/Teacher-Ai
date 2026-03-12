@@ -4,7 +4,7 @@ import IconBook from "@/assets/icons/icon-Book";
 import IconHeart from "@/assets/icons/icon-Heart";
 import IconStar from "@/assets/icons/icon-Star";
 import IconRocket from "@/assets/icons/icon-Rocket";
-import { ThemeToggle } from "@/components/theme-toggle";
+import { ThemeToggle } from "@/components/theme/theme-toggle";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 

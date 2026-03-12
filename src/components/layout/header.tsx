@@ -2,7 +2,7 @@
 
 import { History, Menu } from "lucide-react";
 import { Baloo_2 } from "next/font/google";
-import { ThemeToggle } from "@/components/theme-toggle";
+import { ThemeToggle } from "@/components/theme/theme-toggle";
 import { useSidebarStore } from "@/store/useSidebarStore";
 import IconLogo from "@/assets/icons/icon-Logo"; // Placeholder, I'll check if this exists or just use an image/svg
 
