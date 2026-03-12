@@ -46,13 +46,13 @@ if (authToken) {
         {/* Rocket Graphic */}
         <div className="absolute top-[38%] left-[15%] opacity-80 w-24 h-24 animate-float">
           <div className="w-full h-full -rotate-12 [&>div]:w-full [&>div]:h-full">
-            <IconRocket />
+            <IconRocket className="opacity-[0.2]" />
           </div>
         </div>
         {/* Book Graphic */}
         <div className="absolute top-[53%] right-[15%] opacity-80 w-20 h-20 animate-float-delayed">
           <div className="w-full h-full rotate-12 [&>div]:w-full [&>div]:h-full">
-            <IconBook />
+            <IconBook className="opacity-[0.2]" />
           </div>
         </div>
         {/* Heart Graphic */}
